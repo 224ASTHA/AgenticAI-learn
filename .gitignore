@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# FAISS / vector store artifacts (if generated locally)
+*.faiss
+*.pkl
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
